@@ -3,8 +3,8 @@
 Bu depo, aynı başlıklı kitap bölümünde kullanılan uygulama kodlarını, Jupyter
 defterlerini ve şekilleri içermektedir.
 
-**Yazarlar:** Ahmet Fevzi CAN ([ORCID 0009-0002-2977-5259](https://orcid.org/0009-0002-2977-5259)),
-Şirin Gülten ÇELİKASLAN
+**Yazar:** Ahmet Fevzi CAN, Balıkesir Üniversitesi, Fen Bilimleri Enstitüsü
+([ORCID 0009-0002-2977-5259](https://orcid.org/0009-0002-2977-5259))
 
 ## İçerik
 
